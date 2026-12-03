@@ -1,0 +1,27 @@
+variable,question_section,label,type,values,notes
+respondent_id,meta,Respondent ID,string,,Anonymous
+role,A,Role,categorical,CIO/CTO/CDO; CFO; BU head; Data/ML lead; Eng/IT lead; Security/Legal; Procurement,
+decision_role,A,Decision involvement,categorical,Final; Influence; Evaluate,
+company_size,A,Company size band,categorical,100-999; 1000-9999; 10000+,
+industry,A,Industry,categorical,,
+ai_stage,B,AI adoption stage,ordinal,1 Exploring; 2 Piloting; 3 Production; 4 Scaled,
+budget_trend,B,"AI budget change, 12 months",scale,1-5,
+annual_ai_spend_band,B,Annual AI spend band,categorical,,
+build_vs_buy,B,Build vs buy preference,scale,1 Buy ... 5 Build,
+cycle_months,C,Months from trigger to contract,numeric,,
+stakeholders,C,Number of stakeholders,numeric,,
+stall_reason,C,Biggest delay,categorical,,
+imp_<attribute>,D,Importance of attribute,scale,1-5,"12 attributes: accuracy, security, integration, explainability, support, price, roadmap, references, data_residency, customization, time_to_value, ecosystem"
+aware_<vendor>,E,Aided awareness,binary,0/1,
+consider_<vendor>,E,Consideration,binary,0/1,
+use_<vendor>,E,Current use,binary,0/1,
+nps_<vendor>,E,Likelihood to recommend,numeric,0-10,Users only
+rate_<vendor>_<attribute>,E,Vendor rating,scale,1-5,"ease_of_deployment, customization, security_trust, value, innovation"
+barrier_<name>,F,Barrier severity,scale,1-5,"data_readiness, skills, governance, hallucination, regulation, change_mgmt, integration, cost"
+pricing_pref,G,Preferred pricing model,categorical,Per seat; Usage; Outcome; Platform fee,
+roi_realized,H,Realized ROI vs expectation,scale,1-5,
+roi_expected,H,Expected ROI,scale,1-5,
+intent_expand,I,Intent to expand,scale,1-5,
+intent_switch,I,Intent to switch,scale,1-5,
+duration_sec,J,Completion time,numeric,seconds,
+attention_check,J,Attention check passed,binary,0/1,

@@ -1,0 +1,4 @@
+segment,target_accounts,adoption_rate_low,adoption_rate_base,adoption_rate_high,acv_usd_low,acv_usd_base,acv_usd_high,serviceable_share,obtainable_share_base,source_note
+Mid-market (100-999),50000,0.15,0.25,0.35,20000,40000,60000,0.60,0.03,PLACEHOLDER: replace with sourced account counts and spend
+Large (1000-9999),12000,0.30,0.45,0.60,80000,150000,250000,0.60,0.03,PLACEHOLDER: replace with sourced account counts and spend
+Enterprise (10000+),2500,0.50,0.70,0.85,300000,600000,1200000,0.50,0.02,PLACEHOLDER: replace with sourced account counts and spend

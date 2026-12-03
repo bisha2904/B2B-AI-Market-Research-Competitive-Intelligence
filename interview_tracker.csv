@@ -1,0 +1,2 @@
+interview_id,date,role_group,function,company_size_band,industry,ai_stage,decision_role,interviewer,consent_recorded,transcript_stored_path,status
+INT-001,2026-12-10,Economic buyer,IT,1000-9999,Financial services,Piloting,Final decision,Analyst A,yes,secure-store/INT-001,scheduled

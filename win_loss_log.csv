@@ -1,0 +1,2 @@
+deal_id,outcome,vendors_considered,top_decision_factors,biggest_objection,price_role_1to5,security_role_1to5,integration_role_1to5,notes_anonymized,interviewer,date
+WL-001,won,ExampleCo; CompetitorB,integration; security,Data residency,3,5,4,Example row,Analyst A,2026-12-12

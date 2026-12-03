@@ -1,0 +1,2 @@
+company,pricing_model,unit,entry_price_usd,mid_tier_price_usd,enterprise_pricing,minimum_commitment,free_trial,overage_or_hidden_costs,contract_terms,source,date_captured
+ExampleCo,Per seat,user/month,30,50,Custom,Annual,Yes,API usage overage,12-month,Public pricing page,2026-12-03

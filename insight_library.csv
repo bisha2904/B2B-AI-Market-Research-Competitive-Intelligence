@@ -1,0 +1,2 @@
+insight_id,source_type,source_id,theme,jtbd_statement,anonymized_quote,segment,confidence_1to5,supporting_sources_count,date
+INS-001,interview,INT-001,Security review delay,"When we buy AI, we want a fast, predictable security review so we can launch inside the quarter","Security signed off after three rounds",Financial services,3,2,2026-12-15

@@ -1,0 +1,4 @@
+risk_id,risk,likelihood_1to5,impact_1to5,mitigation,owner,status
+R-001,Hard-to-reach senior respondents,4,4,Mix expert networks and client contacts,Fieldwork coordinator,open
+R-002,Hype bias in responses,4,3,Ask about actual projects and spend,Research lead,open
+R-003,Fast-changing market,4,3,Date-stamp data; 6-month refresh,Project lead,open
